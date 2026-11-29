@@ -1,0 +1,71 @@
+{
+  "schema_version": 2,
+  "id": "wh80-v123",
+  "device": "NuPhy WH80",
+  "firmware": "123",
+  "component": "main keyboard firmware (not RF or dongle)",
+  "flash_enabled": true,
+  "status": "alpha: one user-reported successful hardware installation of the full-red preset",
+  "stock": {
+    "release_date": "2026-11-03",
+    "metadata_url": "https://drive.nuphy.io/api/nuphyIo/getLastFirmwareVersionsByType?businessId=1930159537674031106&type=1",
+    "archive_url": "https://cdn.nuphy.io/image/2026/11/03/8240aecd64914fa39b951fd5c59cea65.zip",
+    "archive_member": "WH80_V123_CS_0CCE999C_20261029.bin",
+    "sha256": "d11bbbf33ada74e1cd72644b9e9fd23022bf0685c11eb43f9135ca7ccc408970",
+    "size_bytes": 141056
+  },
+  "slot": {
+    "file_offset": 42768,
+    "analysis_base": 20480,
+    "virtual_address": 63248,
+    "length_bytes": 10,
+    "before_hex": "1306b00f9305800e3d45",
+    "original_rgb": "#0FE8FB",
+    "registers": { "red": "a0", "green": "a1", "blue": "a2" },
+    "evidence": [
+      "Routine near 0xF6EA tests the HID Caps Lock LED bit (mask 0x02) on two paths that converge at 0xF70A.",
+      "0xF710..0xF71A loads (15, 232, 251) into a0, a1, a2 and is followed by an unchanged status-byte store and 'jal ra, 0x1021A'.",
+      "0x1021A stores the channels as bytes and loops 48 times (front-bar LED count).",
+      "No direct branch or jump targets the interior of the slot (all-alignment sweep).",
+      "The before_hex pattern occurs exactly once in the stock image."
+    ]
+  },
+  "presets": [
+    {
+      "name": "red",
+      "rgb": "#FF0000",
+      "after_hex": "130600001305f00f8145",
+      "changed_bytes": 6,
+      "patched_sha256": "6b6895791693d74320fdb02c0744afe022ad7acb09ae6d58012469fefaa2d789",
+      "hardware_tested": true,
+      "notes": "Installed once via NuPhyIO's own updater; owner reported the Caps Lock bar turned red as intended."
+    }
+  ],
+  "usb": {
+    "application_vid": "19f5",
+    "application_pid": "a011",
+    "bootloader_vid": "19f5",
+    "bootloader_pid": "8a04",
+    "device_type": 11
+  },
+  "config": {
+    "profiles": 3,
+    "device_type_string": "11",
+    "checked_fields": "adfhkmnprtv",
+    "fingerprint_fields": "adfhkmnrt"
+  },
+  "updater": {
+    "origin": "https://drive.nuphy.io",
+    "bundle": "/static/js/main.b3fb29e0.js",
+    "bundle_sha256": "581b8c87efbe63e0d577314d2729c3b50dde51e96ac19ba80becfa0e313cd1ff",
+    "webpack_chunk_global": "webpackChunkNuPhyIO",
+    "updater_module": 24968,
+    "updater_export": "f6",
+    "device_enum_export": "ui",
+    "metadata_module": 39006,
+    "metadata_export": "po",
+    "metadata_business_id": "1930159537674031106",
+    "metadata_e2prom": "N",
+    "normalized_e2prom": false
+  }
+}

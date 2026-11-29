@@ -1,0 +1,246 @@
+{
+ "comment": "Shared Python/JS colour-encoding vectors for the V123 slot (before_hex 1306b00f9305800e3d45). Regenerate only after reviewing a deliberate planner change.",
+ "before_hex": "1306b00f9305800e3d45",
+ "vectors": [
+  {
+   "colour": "#FF0000",
+   "fits": true,
+   "slot_hex": "130600001305f00f8145",
+   "nearest": "#FF0000",
+   "nearest_slot_hex": "130600001305f00f8145",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#0FE8FB",
+   "fits": true,
+   "slot_hex": "1306b00f9305800e3d45",
+   "nearest": "#0FE8FB",
+   "nearest_slot_hex": "1306b00f9305800e3d45",
+   "nearest_changed_bytes": 0
+  },
+  {
+   "colour": "#00FF00",
+   "fits": true,
+   "slot_hex": "130600009305f00f0145",
+   "nearest": "#00FF00",
+   "nearest_slot_hex": "130600009305f00f0145",
+   "nearest_changed_bytes": 5
+  },
+  {
+   "colour": "#0000FF",
+   "fits": true,
+   "slot_hex": "1306f00f930500000145",
+   "nearest": "#0000FF",
+   "nearest_slot_hex": "1306f00f930500000145",
+   "nearest_changed_bytes": 4
+  },
+  {
+   "colour": "#FFFFFF",
+   "fits": true,
+   "slot_hex": "1306f00f9305f00f2e85",
+   "nearest": "#FFFFFF",
+   "nearest_slot_hex": "1306f00f9305f00f2e85",
+   "nearest_changed_bytes": 5
+  },
+  {
+   "colour": "#000000",
+   "fits": true,
+   "slot_hex": "13060000930500000145",
+   "nearest": "#000000",
+   "nearest_slot_hex": "13060000930500000145",
+   "nearest_changed_bytes": 5
+  },
+  {
+   "colour": "#FFFF00",
+   "fits": true,
+   "slot_hex": "130600009305f00f2e85",
+   "nearest": "#FFFF00",
+   "nearest_slot_hex": "130600009305f00f2e85",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#FF00FF",
+   "fits": true,
+   "slot_hex": "1306f00f930500003285",
+   "nearest": "#FF00FF",
+   "nearest_slot_hex": "1306f00f930500003285",
+   "nearest_changed_bytes": 5
+  },
+  {
+   "colour": "#00FFFF",
+   "fits": true,
+   "slot_hex": "1306f00f9305f00f0145",
+   "nearest": "#00FFFF",
+   "nearest_slot_hex": "1306f00f9305f00f0145",
+   "nearest_changed_bytes": 4
+  },
+  {
+   "colour": "#FF8000",
+   "fits": true,
+   "slot_hex": "1305f00f930500080146",
+   "nearest": "#FF8000",
+   "nearest_slot_hex": "1305f00f930500080146",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#8000FF",
+   "fits": true,
+   "slot_hex": "1306f00f130500088145",
+   "nearest": "#8000FF",
+   "nearest_slot_hex": "1306f00f130500088145",
+   "nearest_changed_bytes": 5
+  },
+  {
+   "colour": "#FF0080",
+   "fits": true,
+   "slot_hex": "130600081305f00f8145",
+   "nearest": "#FF0080",
+   "nearest_slot_hex": "130600081305f00f8145",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#FFBF00",
+   "fits": true,
+   "slot_hex": "1305f00f9305f00b0146",
+   "nearest": "#FFBF00",
+   "nearest_slot_hex": "1305f00f9305f00b0146",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#80FF00",
+   "fits": true,
+   "slot_hex": "130500089305f00f0146",
+   "nearest": "#80FF00",
+   "nearest_slot_hex": "130500089305f00f0146",
+   "nearest_changed_bytes": 7
+  },
+  {
+   "colour": "#800000",
+   "fits": true,
+   "slot_hex": "13060000130500088145",
+   "nearest": "#800000",
+   "nearest_slot_hex": "13060000130500088145",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#1F1F1F",
+   "fits": true,
+   "slot_hex": "1306f0019305f0017d45",
+   "nearest": "#1F1F1F",
+   "nearest_slot_hex": "1306f0019305f0017d45",
+   "nearest_changed_bytes": 5
+  },
+  {
+   "colour": "#202020",
+   "fits": true,
+   "slot_hex": "13060002930500022e85",
+   "nearest": "#202020",
+   "nearest_slot_hex": "13060002930500022e85",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#FF1F40",
+   "fits": true,
+   "slot_hex": "130600041305f00ffd45",
+   "nearest": "#FF1F40",
+   "nearest_slot_hex": "130600041305f00ffd45",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#C0C0C0",
+   "fits": true,
+   "slot_hex": "1306000c9305000c2e85",
+   "nearest": "#C0C0C0",
+   "nearest_slot_hex": "1306000c9305000c2e85",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#10E8FB",
+   "fits": true,
+   "slot_hex": "1306b00f9305800e4145",
+   "nearest": "#10E8FB",
+   "nearest_slot_hex": "1306b00f9305800e4145",
+   "nearest_changed_bytes": 1
+  },
+  {
+   "colour": "#FF69B4",
+   "fits": false,
+   "slot_hex": null,
+   "nearest": "#DA69DA",
+   "nearest_slot_hex": "1306a00d930590063285",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#6495ED",
+   "fits": false,
+   "slot_hex": null,
+   "nearest": "#7D7DED",
+   "nearest_slot_hex": "1306d00e9305d0072e85",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#FFA07A",
+   "fits": false,
+   "slot_hex": null,
+   "nearest": "#FF8D8D",
+   "nearest_slot_hex": "1305f00f9305d0082e86",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#123456",
+   "fits": true,
+   "slot_hex": "13066005930540034945",
+   "nearest": "#123456",
+   "nearest_slot_hex": "13066005930540034945",
+   "nearest_changed_bytes": 5
+  },
+  {
+   "colour": "#20FF40",
+   "fits": false,
+   "slot_hex": null,
+   "nearest": "#1FFF40",
+   "nearest_slot_hex": "130600049305f00f7d45",
+   "nearest_changed_bytes": 5
+  },
+  {
+   "colour": "#FE2001",
+   "fits": true,
+   "slot_hex": "1305e00f930500020546",
+   "nearest": "#FE2001",
+   "nearest_slot_hex": "1305e00f930500020546",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#FFFE20",
+   "fits": false,
+   "slot_hex": null,
+   "nearest": "#FEFE20",
+   "nearest_slot_hex": "130600029305e00f2e85",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#7F7F7E",
+   "fits": true,
+   "slot_hex": "1306e0079305f0072e85",
+   "nearest": "#7F7F7E",
+   "nearest_slot_hex": "1306e0079305f0072e85",
+   "nearest_changed_bytes": 6
+  },
+  {
+   "colour": "#0F0F0F",
+   "fits": true,
+   "slot_hex": "1306f0009305f0003d45",
+   "nearest": "#0F0F0F",
+   "nearest_slot_hex": "1306f0009305f0003d45",
+   "nearest_changed_bytes": 4
+  },
+  {
+   "colour": "#E0E0E1",
+   "fits": true,
+   "slot_hex": "1306100e9305000e2e85",
+   "nearest": "#E0E0E1",
+   "nearest_slot_hex": "1306100e9305000e2e85",
+   "nearest_changed_bytes": 5
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "nuphy-wh80-caps-colour",
+  "version": "0.1.0-alpha",
+  "private": true,
+  "description": "Unofficial, experimental Caps Lock indicator colour patch for the NuPhy WH80 (firmware V123).",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node browser/build.mjs",
+    "check:dist": "node browser/build.mjs --check",
+    "test": "node --test browser/test/*.test.js",
+    "test:py": "python -m unittest discover -s tests -v",
+    "lint": "node browser/lint.mjs"
+  }
+}

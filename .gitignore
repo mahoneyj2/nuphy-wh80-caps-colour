@@ -1,0 +1,37 @@
+# --- Never commit vendor firmware, generated firmware, device backups or private correspondence ---
+*.bin
+*.hex
+*.zip
+*.elf
+*.uf2
+firmware/
+downloads/
+backups/
+*.pcap
+*.pcapng
+# NuPhyIO / this tool's configuration exports (contain keymaps and macros)
+*Config*.json
+*Backup*.json
+*backup*.json
+WH80_V*_backup_*.json
+# ...except the synthetic test vectors (lint verifies they are synthetic)
+!tests/vectors/*.json
+# Email / support tickets / screenshots
+*.msg
+*.eml
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+!docs/assets/*.svg
+# Tooling
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+.DS_Store
+Thumbs.db
+
+# Local agent/editor config
+.claude/

@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "id": "wh80-v122",
+  "device": "NuPhy WH80",
+  "firmware": "122",
+  "component": "main keyboard firmware (not RF or dongle)",
+  "flash_enabled": false,
+  "status": "research only: offline cross-check of the same pattern; NOT hardware tested, NOT reviewed for branches, NOT enabled for flashing",
+  "stock": {
+    "archive_member": "WH80_V122_CS_E4EC12B4_20260902.bin",
+    "sha256": "bbc094990620da77eb715feb1df00cf603529528e6dd4a71fdac5725e9a9222c",
+    "size_bytes": 141056
+  },
+  "slot": {
+    "file_offset": 42550,
+    "analysis_base": 20480,
+    "virtual_address": 63030,
+    "length_bytes": 10,
+    "before_hex": "1306b00f9305800e3d45",
+    "original_rgb": "#0FE8FB",
+    "registers": { "red": "a0", "green": "a1", "blue": "a2" },
+    "evidence": [
+      "Identical original instruction bytes found at file offset 0xA636.",
+      "Surrounding Caps Lock mask, call target and control flow have NOT been re-reviewed for this version."
+    ]
+  },
+  "presets": [
+    {
+      "name": "red",
+      "rgb": "#FF0000",
+      "after_hex": "130600001305f00f8145",
+      "changed_bytes": 6,
+      "patched_sha256": "c2bb148f1a684a477f35da73467d863e0f224b596a0225048357cd14824924b5",
+      "hardware_tested": false,
+      "notes": "Offline result only."
+    }
+  ],
+  "usb": {
+    "application_vid": "19f5",
+    "application_pid": "a011",
+    "bootloader_vid": "19f5",
+    "bootloader_pid": "8a04",
+    "device_type": 11
+  }
+}

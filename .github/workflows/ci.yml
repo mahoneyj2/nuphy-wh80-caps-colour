@@ -1,0 +1,47 @@
+name: CI
+
+# Offline only: synthetic fixtures, no USB, no firmware download, no flashing.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - python: "3.10"
+            node: "20"
+          - python: "3.13"
+            node: "22"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: Lint (repository hygiene, JS syntax, forbidden patterns)
+        run: node browser/lint.mjs
+      - name: Lint (Python)
+        run: python tools/lint.py
+      - name: Generated installer is up to date and reproducible
+        run: node browser/build.mjs --check
+      - name: Python tests
+        run: python -m unittest discover -s tests -v
+      - name: JavaScript tests
+        run: node --test browser/test/*.test.js
+      - name: Reference template still parses
+        run: node --check reference/wh80_v123_installer.template.js
+      - name: CLI smoke test (no firmware needed)
+        run: |
+          python tools/patch_firmware.py manifests
+          python tools/patch_firmware.py colour red | grep -q "13 06 00 00 13 05 f0 0f 81 45"
+          python tools/patch_firmware.py colour "#FF69B4" | grep -q "Does NOT fit"

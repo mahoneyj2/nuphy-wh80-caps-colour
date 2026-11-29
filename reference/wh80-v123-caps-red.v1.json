@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "device": "NuPhy WH80",
+  "firmware": "123",
+  "component": "main keyboard firmware (not RF or dongle)",
+  "status": "one user-reported successful hardware installation of full red patch",
+  "stock": {
+    "archive_url": "https://cdn.nuphy.io/image/2026/11/03/8240aecd64914fa39b951fd5c59cea65.zip",
+    "archive_member": "WH80_V123_CS_0CCE999C_20261029.bin",
+    "sha256": "d11bbbf33ada74e1cd72644b9e9fd23022bf0685c11eb43f9135ca7ccc408970",
+    "size_bytes": 141056
+  },
+  "patch": {
+    "file_offset": 42768,
+    "analysis_base": 20480,
+    "virtual_address": 63248,
+    "before_hex": "1306b00f9305800e3d45",
+    "after_hex": "130600001305f00f8145",
+    "length_bytes": 10,
+    "changed_bytes": 6,
+    "old_rgb": "#0FE8FB",
+    "new_rgb": "#FF0000",
+    "patched_sha256": "6b6895791693d74320fdb02c0744afe022ad7acb09ae6d58012469fefaa2d789"
+  },
+  "usb": {
+    "application_vid": "19f5",
+    "application_pid": "a011",
+    "bootloader_vid": "19f5",
+    "bootloader_pid": "8a04",
+    "device_type": 11
+  },
+  "updater": {
+    "origin": "https://drive.nuphy.io",
+    "bundle": "/static/js/main.b3fb29e0.js",
+    "bundle_sha256": "581b8c87efbe63e0d577314d2729c3b50dde51e96ac19ba80becfa0e313cd1ff",
+    "metadata_module": 39006,
+    "updater_module": 24968,
+    "metadata_business_id": "1930159537674031106",
+    "metadata_e2prom": "N",
+    "normalized_e2prom": false
+  }
+}
